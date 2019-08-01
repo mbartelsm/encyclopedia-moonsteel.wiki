@@ -8,31 +8,31 @@
 
 ## Eternals
 
-* Aemon
-* Aardan
-* Argenn
-* Asande
-* Enkaron & Ferion
-* Diskar
-* Disseris
-* Ihtan
-* Jusmeter
-* Korkolet
-* Lumas
-* Nidelin
-* Noster
-* Ossern
-* Orlorn
-* Ryast
-* Sorantis
-* Thyrramos
-* Tosmetor
-* Uskomb
-* Vananter
-* Wodir
+* Aemon. Prophet
+* Aardan. Zealot
+* Argenn. Night Maiden
+* Asande. Restorer
+* Enkaron & Ferion. Wolf Twins
+* Diskar. Brine rider
+* Disseris. Shadow queen
+* Ihtan. Golden Wight
+* Jusmeter. Spite
+* Korkolet. Red crone
+* Lumas. Trickstress
+* Nidelin. Seamstress
+* Noster. Tale keeper
+* Ossern. Skeleton king
+* Orlorn. Shadow prince
+* Ryast. Forest spirit
+* Sorantis. Tyrant
+* Thyrramos. Wind walker
+* Tosmetor. Servitor
+* Uskomb. Defiler
+* Vananter. Wandered
+* Wodir. Frost titan
 
 ## Principles
 
-* Abalast
-* Meliorast
-* Tenerast
+* Abalast. Silver principle
+* Meliorast. Golden principle
+* Tenerast. Dark principle
