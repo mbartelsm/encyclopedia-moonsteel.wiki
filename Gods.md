@@ -1,14 +1,12 @@
-# Gods
-
-## Dragons
+# Dragons
 
 * Arrakeena
 * Solaster
 * Lunaria
 
-## Eternals
+# Eternals
 
-### Shades
+## Shades
 
 * Aardan. Zealot
 * Argenn. Night Maiden
@@ -22,7 +20,7 @@
 * Vananter. Wandered
 * Wodir. Frost titan
 
-### Wight gods
+## Wight gods
 
 * Aemon. Prophet
 * Ihtan. Golden Wight
@@ -32,23 +30,23 @@
 * Tosmetor. Servitor
 * Uskomb. Defiler
 
-### Beast gods
+## Beast gods
 
 * Enkaron & Ferion. Wolf Twins
 * Diskar. Brine rider
 * Ryast. Forest spirit
 * Thyrramos. Wind walker
 
-## Principles
+# Principles
 
-### Silver principles
+## Silver principles
 
 * Abalast. Silver principle
 
-### Golden principles
+## Golden principles
 
 * Meliorast. Golden principle
 
-### Dark principles
+## Dark principles
 
 * Tenerast. Dark principle
