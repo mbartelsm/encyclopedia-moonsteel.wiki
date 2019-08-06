@@ -3,3 +3,4 @@
 
 * [Races](Races)
 * [Gods](Gods)
+* [Names](Names)
